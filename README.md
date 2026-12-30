@@ -6,7 +6,7 @@ Though the implementations are purposely omitted from this repository in thwarti
 ## Final Project - Markov Chain Predictive Language Model
 The final assignment demonstrates comprehension in the overall course topics. The resulting application is a Markov Chain-styled Predictive Language Model. It is included in this repository inside the "Comprehensive Project - Markov Chain Predictive Language Model" .zip folder.
 
-### How to Run
+#### How to Run
 1. Download the .zip folder & extract its contents where you want.
 
 2. Compile the Java files using a terminal in the extracted folder with:
