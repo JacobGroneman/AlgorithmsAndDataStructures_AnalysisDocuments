@@ -10,7 +10,9 @@ The final assignment demonstrates comprehension in the overall course topics. Th
 1. Download the .zip folder & extract its contents where you want.
 
 2. Compile the Java files using a terminal in the extracted folder with:
-  javac -d . Model.java TextGenerator.java
+```powershell
+javac -d . Model.java TextGenerator.java
+```
 
 The -d . tells Java to place the compiled classes in the appropriate package directory (comprehensive).
 
