@@ -29,21 +29,21 @@ The four arguments are
 
 example:
 ```powershell
-java comprehensive.TextGenerator "Text Input Resources/helloWorld.txt" "hello" 100 "random"
+java comprehensive.TextGenerator "Text Input Resources/Murasaki Shikibu-A Wreath of Cloud.txt" "I" 100 "random"
 ```
 
 Other generation modes:
 
 ```powershell
-java comprehensive.TextGenerator "Text Input Resources/helloWorld.txt" "hello" 5 "probable"
+java comprehensive.TextGenerator "Text Input Resources/Murasaki Shikibu-A Wreath of Cloud.txt" "the" 5 "probable"
 ```
 
 ```powershell
-java comprehensive.TextGenerator "Text Input Resources/helloWorld.txt" "hello" 100 "deterministic"
+java comprehensive.TextGenerator "Text Input Resources/Murasaki Shikibu-A Wreath of Cloud.txt" "experience" 100 "deterministic"
 ```
 
 ```powershell
-java comprehensive.TextGenerator "Text Input Resources/helloWorld.txt" "hello" 100 "random"
+java comprehensive.TextGenerator "Text Input Resources/Murasaki Shikibu-A Wreath of Cloud.txt" "a" 100 "random"
 ```
 
 Important: Both Java files declare package comprehensive;, so Java expects them to belong to the comprehensive package even though they're physically sitting in the project root. The javac -d . command handles that when compiling.
