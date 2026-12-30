@@ -31,10 +31,11 @@ Other generation modes:
 Important: Both Java files declare package comprehensive;, so Java expects them to belong to the comprehensive package even though they're physically sitting in the project root. The javac -d . command handles that when compiling.
 
 The four arguments are:
+
 Argument	Description	Example
-args[0]	Training text file path	"""training.txt"""
-args[1]	Starting/seed word	"""the"""
-args[2]	Number of words (k)	100
-args[3]	Output type	"""random"""
+-- args[0]	Training text file path	"""training.txt"""
+-- args[1]	Starting/seed word	"""the"""
+-- args[2]	Number of words (k)	100
+-- args[3]	Output type	"""random"""
 
 Please enjoy the analysis documents & comprehensive project.
